@@ -1,0 +1,6 @@
+# Disposable / local working files (do not deploy to Vercel)
+scratch/
+prototype-index.html
+INFO.md
+.DS_Store
+Thumbs.db
